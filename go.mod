@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/spf13/cobra v1.10.2
-	github.com/unidoc/unipdf/v5 v5.3.0
+	github.com/unidoc/unipdf/v5 v5.3.1
 )
 
 require (

@@ -45,8 +45,8 @@ github.com/unidoc/typesetting v0.1.1 h1:R4BngsypjFjxImfVNfUu6bRI7ZS6TiDLeYuAWme8
 github.com/unidoc/typesetting v0.1.1/go.mod h1:eHsEFFepTNb3mQejy1xy9AfgU2gCZJod2PA8duITHEY=
 github.com/unidoc/unichart v0.5.2 h1:DVsk7IW4ZJJJAJpLJYyKndwDDx5Z4XXgtG+GF1u9Ymo=
 github.com/unidoc/unichart v0.5.2/go.mod h1:/8yJsL49OqBOyG53JFVZOwwDXDquo/ZRMkfz9fNsVgc=
-github.com/unidoc/unipdf/v5 v5.3.0 h1:ry40I4bVmb4QCKmOICdKPLhkYcRy8jRw2Y4jmRB6S2Q=
-github.com/unidoc/unipdf/v5 v5.3.0/go.mod h1:aG2OE9ZaWoWJl+3UpvUdbCyp6WSC0d3/ZGOjSltsJxY=
+github.com/unidoc/unipdf/v5 v5.3.1 h1:d73PgU3uM2sH4QTMJLIdvzg3IExMAyg64v2oH2Cnc9M=
+github.com/unidoc/unipdf/v5 v5.3.1/go.mod h1:aG2OE9ZaWoWJl+3UpvUdbCyp6WSC0d3/ZGOjSltsJxY=
 github.com/unidoc/unitype v0.5.1 h1:UwTX15K6bktwKocWVvLoijIeu4JAVEAIeFqMOjvxqQs=
 github.com/unidoc/unitype v0.5.1/go.mod h1:3dxbRL+f1otNqFQIRHho8fxdg3CcUKrqS8w1SXTsqcI=
 go.yaml.in/yaml/v3 v3.0.4/go.mod h1:DhzuOOF2ATzADvBadXxruRBLzYTpT36CKvDb3+aBEFg=
